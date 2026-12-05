@@ -1,0 +1,8 @@
+bucket,n,avg_score,med_score,pct_0,pct_10,avg_chars
+0. Admits unplayed / watched,340,6.96,10.0,17.1,53.8,785.0
+1. Hours not stated,25826,5.29,5.0,26.1,35.4,425.0
+2. 1 to 5 hours,111,3.92,3.0,31.5,14.4,716.0
+3. 6 to 15 hours,375,5.16,5.0,20.0,25.1,821.0
+4. 16 to 30 hours,413,7.53,10.0,7.5,52.3,855.0
+5. 31+ hours,172,7.53,10.0,9.9,53.5,932.0
+6. Beat story (hrs unstated),109,6.65,9.0,11.9,42.2,1206.0

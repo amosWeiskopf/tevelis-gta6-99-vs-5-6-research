@@ -1,0 +1,11 @@
+comparison,n_a,n_b,mean_a,mean_b,diff_pts,ci_lo,ci_hi,cliffs_delta,p_value
+Playtime: 16+ hours vs. 1 to 5 hours,603,112,7.57,3.92,3.65,2.87,4.41,0.52,2.0354202406685032e-20
+Campaign: Ch. 1 to 3 vs. Ending,681,534,8.03,3.89,4.14,3.79,4.51,0.603,7.637973208027854e-77
+Hardware: Xbox Series S vs. PS5 Pro,143,408,7.47,4.74,2.73,2.08,3.36,0.411,9.866657654494199e-14
+LLM prose: 2+ AI tells vs. 0 tells (Human),56,25929,7.02,5.35,1.67,0.68,2.56,0.21,0.0049582543514194236
+Clones: cos >= 0.92 (non-xplat) vs. Unique,1773,24511,7.86,5.21,2.65,2.46,2.84,0.367,5.748700605137934e-157
+Double-voters: PS5+Xbox vs. Single-platform,1062,26284,4.6,5.39,-0.79,-1.05,-0.53,-0.105,2.098687441977646e-09
+Language: PT/FR/RU/IT vs. English,2569,20967,7.33,5.04,2.29,2.13,2.45,0.295,3.5671721702457273e-140
+Franchise: RDR2 fans vs. San Andreas fans,2442,374,6.78,3.86,2.92,2.5,3.32,0.407,2.7937958038611586e-39
+Protagonist: Neither named vs. Lucia only,23524,966,5.46,3.83,1.62,1.4,1.87,0.208,4.762103240705887e-30
+Authenticity: Top 90 to 100 vs. Post-launch X,1519,301,6.09,6.32,-0.22,-0.54,0.1,0.037,0.3063531291846807

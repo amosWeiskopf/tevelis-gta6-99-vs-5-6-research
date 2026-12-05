@@ -1,0 +1,28 @@
+factor,coef_pts,std_err,t_stat
+Mentions Woke/DEI,-2.434,0.077,-31.6
+Mentions Refund/Regret,-2.333,0.141,-16.56
+Mentions Price/Monetization,-1.716,0.131,-13.07
+Mentions Delay/13-yr Wait,-1.716,0.088,-19.56
+Cross-Platform Double-Voter,-1.458,0.138,-10.53
+Mentions San Andreas,-1.336,0.184,-7.25
+Mentions Bugs/Crashes,-1.052,0.068,-15.52
+Mentions Ending,-0.827,0.177,-4.67
+Mentions 30fps/Framerate,-0.649,0.069,-9.42
+Played 1-5 Hours,-0.62,0.388,-1.6
+Spoiler Flagged,-0.407,0.082,-4.94
+Mentions Lucia,-0.402,0.103,-3.89
+Hardware: PS5 Pro,-0.141,0.207,-0.68
+Mentions Jason,-0.13,0.107,-1.22
+Mentions Story/Campaign,-0.116,0.06,-1.92
+Has AI/LLM Tell,-0.018,0.113,-0.16
+Platform: Xbox Series X,-0.009,0.064,-0.15
+Mentions Graphics/Visuals,1.034,0.06,17.37
+Lang: Spanish,1.084,0.079,13.69
+Mentions Vice City/Map,1.29,0.078,16.44
+In Semantic Clone Cluster,1.33,0.093,14.28
+Mentions RDR2,1.363,0.086,15.94
+Mentions Review Bomb/Haters,2.005,0.082,24.37
+Played 16+ Hours,2.213,0.168,13.2
+Hardware: Xbox Series S,2.299,0.329,6.98
+Mentions GOTY/Masterpiece,2.329,0.088,26.56
+Lang: PT/FR/RU/IT,2.406,0.086,27.88

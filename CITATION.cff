@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this report or dataset, please reference it as below."
+title: "99 vs. 5.6: Anatomy of the Grand Theft Auto VI Launch Split"
+type: dataset
+authors:
+  - family-names: "Weiskopf"
+    given-names: "Amos"
+    affiliation: "Tevelis Limited"
+    website: "https://tevelis.com/amos/"
+date-released: "2026-11-23"
+url: "https://tevelis.com/research/gta6/"
+license: "CC-BY-4.0"
+keywords:
+  - "Grand Theft Auto VI"
+  - "platform bias"
+  - "sentiment analysis"
+  - "review forensics"
+  - "YouTube economics"
+  - "Metacritic"
