@@ -4,6 +4,7 @@
 **Publisher:** [Tevelis Research](https://tevelis.com/) (Tevelis Limited, Cyprus)
 **Author:** [Amos Weiskopf](https://tevelis.com/amos/)
 **Full interactive report and inline viewer:** [https://tevelis.com/research/gta6/](https://tevelis.com/research/gta6/)
+**Zenodo DOI:** [10.5281/zenodo.24875945](https://doi.org/10.5281/zenodo.24875945)
 **License:** CC-BY-4.0 (free to cite, reproduce charts, and reuse aggregate tables with attribution to Tevelis Research)
 
 ## Overview
